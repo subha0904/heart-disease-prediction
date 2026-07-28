@@ -135,6 +135,8 @@ Evaluation metrics:
 
 The trained ANN model is deployed using Streamlit.
 
+Demo Link
+
 ## Features of the Web Application:
 
 ✅ User-friendly interface  
@@ -144,11 +146,6 @@ The trained ANN model is deployed using Streamlit.
 ✅ Prediction confidence percentage  
 ✅ Model accuracy display  
 
-
-
----
-
-# Demo 
 
 
 
