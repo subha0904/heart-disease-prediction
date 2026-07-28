@@ -131,20 +131,11 @@ Evaluation metrics:
 
 ---
 
-# 🖥️ Streamlit Web Application Demo
 
-The trained ANN model is deployed using Streamlit.
+# Demo Link:
 
-Demo Link
+https://heart-disease-prediction-vsnyuqxfztzrnyahroubk6.streamlit.app/
 
-## Features of the Web Application:
-
-✅ User-friendly interface  
-✅ Patient information input  
-✅ Binary values converted into meaningful labels  
-✅ Real-time prediction  
-✅ Prediction confidence percentage  
-✅ Model accuracy display  
 
 
 
